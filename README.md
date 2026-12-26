@@ -22,8 +22,8 @@ machine learning &nbsp;·&nbsp; data science &nbsp;·&nbsp; problem solving
 [![Email](https://img.shields.io/badge/Email-5a7d6e?style=flat-square&logo=gmail&logoColor=white)](mailto:zirarmohamed05@icloud.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-3d6b7a?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-zirar-b60585396)
 
-*"if you could go back and change things... would you?"*
-`still deciding. 🦋`
+*"when you're lost in the dark*
+`look for the light."` ᖭི༏ᖫྀ
 
 </div>
 
