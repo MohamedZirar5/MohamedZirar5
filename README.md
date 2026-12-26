@@ -23,7 +23,7 @@ machine learning &nbsp;·&nbsp; data science &nbsp;·&nbsp; problem solving
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-3d6b7a?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-zirar-b60585396)
 
 *"when you're lost in the dark*
-`look for the light."` ᖭི༏ᖫྀ
+`look for the light.`" ᖭི༏ᖫྀ
 
 </div>
 
